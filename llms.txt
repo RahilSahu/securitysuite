@@ -1,0 +1,35 @@
+# SecuritySuite
+
+> SecuritySuite is a Burp Suite alternative for Android and the web: a browser-based web application security testing toolkit to intercept, edit, repeat, fuzz and scan HTTP traffic without installing a desktop proxy. Live at https://securitysuite-woad.vercel.app
+
+## What it does
+
+SecuritySuite gives penetration testers and application security engineers the core Burp-style workflow in the browser and on Android: an intercepting proxy, a Repeater for manual request work, an Intruder for fuzzing, a passive scanner, and supporting tools (Decoder, Comparer, Sequencer). An AI-agent API lets an AI agent drive the suite through JavaScript calls that return JSON. For authorised testing only, on systems you own or have written permission to test.
+
+## Key features
+
+- Proxy and Intercept: hold, edit, forward or drop requests, with HAR and cURL import
+- Intruder: payload positions with Sniper, Battering Ram, Pitchfork and Cluster Bomb attack types, plus built-in SQL injection, XSS, path traversal, IDOR and auth payload sets
+- Passive scanner: security headers, CORS, cookie flags, JWT issues and sensitive data patterns
+- Dashboard with a visual site map graph, scan overview, scope filters and a live event log; in-app browser and crawler that log traffic to Proxy History
+- Three transports: a server Relay with an SSRF guard for public targets, Direct browser fetch, and a Proxy Bridge that captures same-network phone traffic
+- Android app (v4.x): a native intercepting browser with its own HTTP engine, Intruder, Repeater, history with JSON export, and a signed APK on the releases page
+
+## Who it is for
+
+Penetration testers, AppSec engineers and students who want a Burp-style toolkit that runs anywhere a browser runs.
+
+## Tech stack
+
+HTML and JavaScript web app with a server relay function, plus a native Android app. License: MIT.
+
+## Links
+
+- Repository: https://github.com/RahilSahu/securitysuite
+- Live app: https://securitysuite-woad.vercel.app
+
+## Author
+Rahil Sahu, Penetration Tester and Application Security Engineer (4.8 years, TeamLease RegTech). Expertise: application security, VAPT, cloud security (AWS and Azure), AI security and LLM security, API security, OWASP.
+- Portfolio: https://rahilsahu-portfolio.netlify.app
+- GitHub: https://github.com/RahilSahu
+- LinkedIn: https://www.linkedin.com/in/rahilsahu
